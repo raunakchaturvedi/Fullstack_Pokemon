@@ -1,0 +1,32 @@
+body{
+    font-family: Arial;
+    text-align: center;
+    margin-top: 20px;
+}
+
+#searchBox{
+    width: 300px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+#pokemonList{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.card{
+    width: 140px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card img{
+    width: 100px;
+    height: 100px;
+}
